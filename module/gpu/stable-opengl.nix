@@ -5,11 +5,6 @@ with lib;
 # NVIDIA-GPU related
 
 {
-  #imports = [
-  #  # "./nvidia-docker.nix"    # Include the necessary file for Nvidia virtualization (if needed)
-  #];
-
-  
   # ---------------------------------------------------------------------
   # Direct Rendering Infrastructure (DRI) support, both for 32-bit and 64-bit, and 
   # Make sure opengl is enabled
